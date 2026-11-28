@@ -10,6 +10,11 @@ export default defineConfig({
       fileName: 'index',
       cssFileName: 'style',
     },
+    rolldownOptions: {
+      // Peer dependencies are provided by the consuming application, never bundled.
+      // Matches react, react-dom and subpaths such as react/jsx-runtime and react-dom/client.
+      external: [/^react(-dom)?(\/.*)?$/],
+    },
     sourcemap: true,
     emptyOutDir: true,
   },
