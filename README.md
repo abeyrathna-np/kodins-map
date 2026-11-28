@@ -1,8 +1,8 @@
 # kodins-map
 
-A generic GIS mapping framework for React. Add one component to an application page, give it a configuration, and it renders a complete map application — sidebar, map, layer panel, basemap selector and controls. Extensions are installed separately as plugins and loaded at runtime, without rebuilding the application.
+A generic GIS mapping framework for React. Add one component to an application page, give it a configuration, and it renders a complete map application â€” sidebar, map, layer panel, basemap selector and controls. Extensions are installed separately as plugins and loaded at runtime, without rebuilding the application.
 
-> **Status:** early development (Sprint 1 — Foundation & First Map). Not ready for use yet.
+> **Status:** early development (Sprint 1 â€” Foundation & First Map). Not ready for use yet.
 
 ## How an application uses it
 
@@ -21,7 +21,7 @@ The configuration describes base maps, layers (GeoJSON, WMS, XYZ and more), SLD 
 ## Tech stack
 
 - React + TypeScript
-- OpenLayers (encapsulated — applications never use OpenLayers directly)
+- OpenLayers (encapsulated â€” applications never use OpenLayers directly)
 - Vite (build and demo app)
 - Vitest + React Testing Library, Playwright (tests)
 
@@ -60,7 +60,7 @@ Scripts are added as the tooling is set up. Planned names:
 | Script | Purpose | Added in |
 |---|---|---|
 | `npm run dev` | Run the demo app with dummy JSON | S02.1-T05 |
-| `npm run build` | Build the library package | S01.2-T05 |
+| `npm run build` | Build the library package | S01.2-T02 |
 | `npm run typecheck` | TypeScript type checking | S01.2-T01 |
 | `npm run lint` | ESLint | S01.3-T01 |
 | `npm run format` | Prettier | S01.3-T02 |
@@ -86,9 +86,9 @@ demo/            runnable demo app (not published)
 
 Work is tracked in OpenProject. Each task is done on its own branch and pull request:
 
-- **Branch:** `feature/OP-<work package id>-<short-description>` — e.g. `feature/OP-42-readme-and-scripts`
-- **Commit message:** starts with the task code — e.g. `S01.1-T03: add README`
-- **Pull request title:** `[<task code>] <task title>` — e.g. `[S01.1-T03] Add initial README and project scripts`
+- **Branch:** `feature/OP-<work package id>-<short-description>` â€” e.g. `feature/OP-42-readme-and-scripts`
+- **Commit message:** starts with the task code â€” e.g. `S01.1-T03: add README`
+- **Pull request title:** `[<task code>] <task title>` â€” e.g. `[S01.1-T03] Add initial README and project scripts`
 - **Pull request description:** what changed, what is out of scope, how it was tested, and `OP#<id>` to link the work package
 
 ## Documentation
@@ -100,4 +100,4 @@ The current architecture is **Architecture v0.2 Framework Scope Changes**.
 
 ## Licence
 
-Proprietary — all rights reserved (`UNLICENSED`).
+Proprietary â€” all rights reserved (`UNLICENSED`).
