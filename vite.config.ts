@@ -11,9 +11,10 @@ export default defineConfig({
       cssFileName: 'style',
     },
     rolldownOptions: {
-      // Peer dependencies are provided by the consuming application, never bundled.
-      // Matches react, react-dom and subpaths such as react/jsx-runtime and react-dom/client.
-      external: [/^react(-dom)?(\/.*)?$/],
+      // Never bundled into the library output:
+      // - React (peer dependency, provided by the application)
+      // - OpenLayers (dependency, resolved and tree-shaken by the application's bundler)
+      external: [/^react(-dom)?(\/.*)?$/, /^ol(\/.*)?$/],
     },
     sourcemap: true,
     emptyOutDir: true,
