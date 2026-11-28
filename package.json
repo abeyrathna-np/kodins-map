@@ -1,0 +1,24 @@
+{
+  "name": "@kodins/map",
+  "version": "0.1.0",
+  "description": "Generic GIS mapping framework: configurable React + TypeScript + OpenLayers components that render a complete map application from configuration, with runtime-installable plugins.",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "author": "Nuwan <abeyrathnanp@gmail.com>",
+  "keywords": [
+    "gis",
+    "map",
+    "openlayers",
+    "react",
+    "typescript",
+    "framework"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abeyrathna-np/kodins-map.git"
+  }
+}
