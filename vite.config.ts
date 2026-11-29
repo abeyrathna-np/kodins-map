@@ -5,11 +5,18 @@ import { defineConfig } from 'vite';
 export default defineConfig({
   build: {
     lib: {
-      entry: 'src/index.ts',
+      // Two entries: the code (index) and the package stylesheet (style). Keeping the
+      // stylesheet out of src/index.ts stops a CSS import leaking into the published
+      // type declarations. Output: dist/index.js and dist/style.css.
+      entry: {
+        index: 'src/index.ts',
+        style: 'src/styles/index.css',
+      },
       formats: ['es'],
-      fileName: 'index',
-      cssFileName: 'style',
+      fileName: (_format, entryName) => `${entryName}.js`,
     },
+    // Required for a CSS file to be a build entry in library mode.
+    cssCodeSplit: true,
     rolldownOptions: {
       // Never bundled into the library output:
       // - React (peer dependency, provided by the application)

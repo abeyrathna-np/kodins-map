@@ -1,0 +1,13 @@
+/* Package stylesheet: applications import it once as '@kodins/map/style.css'. */
+
+/* OpenLayers base styles (viewport, controls, attribution). Bundled here because
+   OpenLayers is internal to the framework; applications never import it directly. */
+@import 'ol/ol.css';
+
+/* Framework root container: fills its parent (the application decides the size)
+   and is positioned so overlays and floating panels can be placed inside it. */
+.kodins-map {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
